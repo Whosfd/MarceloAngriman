@@ -1,0 +1,26 @@
+# Configuración para Pages CMS (https://pagescms.org): editor gratuito con formulario
+# para agregar columnas y libros sin tocar código.
+media:
+  input: img
+  output: img
+content:
+  - name: columnas
+    label: Columnas
+    type: file
+    path: data/columnas.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: url, label: Enlace a la nota, type: string, required: true }
+      - { name: anio, label: Año, type: string, required: true }
+  - name: libros
+    label: Libros
+    type: file
+    path: data/libros.json
+    format: json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: detalle, label: Detalle, type: string }
+      - { name: tapa, label: Tapa, type: image }
