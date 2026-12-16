@@ -269,11 +269,11 @@ footer a{color:#1f7f78}
  <div class="card">
   <h2 class="ttl">Contacto</h2><hr class="rule">
   <p class="lead">Escribí directamente a <b>angrimanmarcelo@gmail.com</b> o dejá tu mensaje en el formulario.</p>
-  <form id="f" action="https://api.web3forms.com/submit" method="POST">
-   <label>Nombre *<input id="nombre" name="nombre" required autocomplete="name"></label>
+  <form id="f" data-key="b6c3c4df-3c00-47b2-b388-981deba73709" action="https://api.web3forms.com/submit" method="POST">
+   <label>Nombre *<input id="nombre" name="name" required autocomplete="name"></label>
    <label>Email *<input id="email" name="email" type="email" required autocomplete="email"></label>
-   <label class="w">Asunto<input id="asunto" name="asunto"></label>
-   <label class="w">Mensaje<textarea id="mensaje" name="mensaje"></textarea></label>
+   <label class="w">Asunto<input id="asunto" name="subject"></label>
+   <label class="w">Mensaje<textarea id="mensaje" name="message"></textarea></label>
    <button class="btn" type="submit">Enviar</button>
    <p class="note" id="fnote" hidden></p>
   </form>
@@ -325,7 +325,7 @@ fetch('data/libros.json').then(r=>r.json()).then(d=>{$('#books').innerHTML=d.map
 $('#f').addEventListener('submit',async e=>{e.preventDefault();const n=$('#fnote');n.hidden=false;
  const key=$('#f').dataset.key;
  if(!key){n.textContent='Vista previa: el formulario todavía no está conectado. Mientras tanto, escribí a angrimanmarcelo@gmail.com.';return}
- try{const fd=new FormData($('#f'));fd.append('access_key',key);const r=await fetch($('#f').action,{method:'POST',body:fd});n.textContent=r.ok?'¡Gracias! Tu mensaje fue enviado.':'No se pudo enviar. Probá escribiendo a angrimanmarcelo@gmail.com.';if(r.ok)$('#f').reset()}catch{n.textContent='No se pudo enviar. Probá escribiendo a angrimanmarcelo@gmail.com.'}});
+ try{const fd=new FormData($('#f'));fd.append('access_key',key);fd.append('from_name','Sitio web Marcelo Angriman');const r=await fetch($('#f').action,{method:'POST',body:fd});n.textContent=r.ok?'¡Gracias! Tu mensaje fue enviado.':'No se pudo enviar. Probá escribiendo a angrimanmarcelo@gmail.com.';if(r.ok)$('#f').reset()}catch{n.textContent='No se pudo enviar. Probá escribiendo a angrimanmarcelo@gmail.com.'}});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

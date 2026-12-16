@@ -38,7 +38,6 @@ The "Columnas 2026" page shows every entry whose year matches `ACTUAL` in `index
 ## Contact form
 
 The form posts to Web3Forms (free tier). Get an access key at https://web3forms.com with Marcelo's email, then add it to the form tag in `index.html`:
-`<form id="f" data-key="YOUR-KEY" ...>`. Until then the form tells visitors to write to the email address.
 
 ## Still to carry over from Wix
 
