@@ -379,7 +379,7 @@ $('#q').addEventListener('input',drawArchive);
 fetch('data/libros.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('#books').innerHTML=d.map(b=>`<figure><img loading="lazy" src="${esc(b.tapa)}" alt="Tapa de ${esc(b.titulo)}"><figcaption>${esc(b.titulo)}${b.detalle?`<span>${esc(b.detalle)}</span>`:''}</figcaption></figure>`).join('')});
 
 /* media */
-let med=[],mcat='fotos',mshown=[],mi=0;const CAT={fotos:'Fotos',afiches:'Afiches',prensa:'Prensa',todo:'Todo'};
+let med=[],mcat='fotos',mshown=[],mi=0;const CAT={fotos:'Fotos',afiches:'Afiches',prensa:'Prensa'};
 const drawMedia=()=>{mshown=med.filter(m=>mcat==='todo'||m.cat===mcat);
  $('#gal').innerHTML=mshown.map((m,i)=>`<button type="button" data-i="${i}"><img loading="lazy" src="${esc(m.thumb)}" alt="${esc(m.titulo)}"><span>${esc(m.titulo)}</span></button>`).join('')};
 const openLb=i=>{mi=(i+mshown.length)%mshown.length;const m=mshown[mi];$('#lb img').src=m.src;$('#lb img').alt=m.titulo;$('#lb figcaption').textContent=m.titulo;if(!$('#lb').open)$('#lb').showModal()};
