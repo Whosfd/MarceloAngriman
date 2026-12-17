@@ -1,0 +1,200 @@
+[
+ {
+  "src": "img/media/01.jpg",
+  "thumb": "img/media/01-t.jpg",
+  "cat": "fotos",
+  "titulo": "En la Feria del Libro, con «Responsabilidad y prevención en establecimientos educativos»"
+ },
+ {
+  "src": "img/media/02.jpg",
+  "thumb": "img/media/02-t.jpg",
+  "cat": "fotos",
+  "titulo": "Conferencia"
+ },
+ {
+  "src": "img/media/03.jpg",
+  "thumb": "img/media/03-t.jpg",
+  "cat": "fotos",
+  "titulo": "Disertando en un congreso"
+ },
+ {
+  "src": "img/media/04.jpg",
+  "thumb": "img/media/04-t.jpg",
+  "cat": "fotos",
+  "titulo": "Charla"
+ },
+ {
+  "src": "img/media/05.jpg",
+  "thumb": "img/media/05-t.jpg",
+  "cat": "fotos",
+  "titulo": "«Profesor activo, alumno agradecido»"
+ },
+ {
+  "src": "img/media/06.jpg",
+  "thumb": "img/media/06-t.jpg",
+  "cat": "fotos",
+  "titulo": "Disertación"
+ },
+ {
+  "src": "img/media/07.jpg",
+  "thumb": "img/media/07-t.jpg",
+  "cat": "fotos",
+  "titulo": "Público en la disertación"
+ },
+ {
+  "src": "img/media/08.jpg",
+  "thumb": "img/media/08-t.jpg",
+  "cat": "fotos",
+  "titulo": "Auditorio"
+ },
+ {
+  "src": "img/media/09.jpg",
+  "thumb": "img/media/09-t.jpg",
+  "cat": "fotos",
+  "titulo": "Encuentro"
+ },
+ {
+  "src": "img/media/10.jpg",
+  "thumb": "img/media/10-t.jpg",
+  "cat": "fotos",
+  "titulo": "En la playa"
+ },
+ {
+  "src": "img/media/11.jpg",
+  "thumb": "img/media/11-t.jpg",
+  "cat": "fotos",
+  "titulo": "Entrevista en video"
+ },
+ {
+  "src": "img/media/12.jpg",
+  "thumb": "img/media/12-t.jpg",
+  "cat": "afiches",
+  "titulo": "1.er Congreso Provincial de Deporte, Salud y Turismo, Cinco Saltos"
+ },
+ {
+  "src": "img/media/13.jpg",
+  "thumb": "img/media/13-t.jpg",
+  "cat": "afiches",
+  "titulo": "2.° Congreso de Fútbol Infanto Juvenil"
+ },
+ {
+  "src": "img/media/14.jpg",
+  "thumb": "img/media/14-t.jpg",
+  "cat": "afiches",
+  "titulo": "VII Congreso Nacional de Actividad Física y su Proyección Social"
+ },
+ {
+  "src": "img/media/15.jpg",
+  "thumb": "img/media/15-t.jpg",
+  "cat": "afiches",
+  "titulo": "Congreso del Cuerpo y el Movimiento, El Calafate"
+ },
+ {
+  "src": "img/media/16.jpg",
+  "thumb": "img/media/16-t.jpg",
+  "cat": "afiches",
+  "titulo": "Jornada «Seguridad escolar y salud»"
+ },
+ {
+  "src": "img/media/17.jpg",
+  "thumb": "img/media/17-t.jpg",
+  "cat": "afiches",
+  "titulo": "Presentación de «Responsabilidad y prevención en establecimientos educativos»"
+ },
+ {
+  "src": "img/media/18.jpg",
+  "thumb": "img/media/18-t.jpg",
+  "cat": "afiches",
+  "titulo": "Encuentro virtual Noveduc"
+ },
+ {
+  "src": "img/media/19.jpg",
+  "thumb": "img/media/19-t.jpg",
+  "cat": "afiches",
+  "titulo": "«Compartiendo pasión»"
+ },
+ {
+  "src": "img/media/20.jpg",
+  "thumb": "img/media/20-t.jpg",
+  "cat": "afiches",
+  "titulo": "Gran semana de charlas"
+ },
+ {
+  "src": "img/media/21.jpg",
+  "thumb": "img/media/21-t.jpg",
+  "cat": "afiches",
+  "titulo": "Diálogo Laboral con Raúl Ojeda"
+ },
+ {
+  "src": "img/media/22.jpg",
+  "thumb": "img/media/22-t.jpg",
+  "cat": "afiches",
+  "titulo": "Ciclo «Comahue en su tinta»"
+ },
+ {
+  "src": "img/media/23.jpg",
+  "thumb": "img/media/23-t.jpg",
+  "cat": "afiches",
+  "titulo": "Programa de capacitación ADUNC"
+ },
+ {
+  "src": "img/media/24.jpg",
+  "thumb": "img/media/24-t.jpg",
+  "cat": "afiches",
+  "titulo": "Curso de posgrado"
+ },
+ {
+  "src": "img/media/25.jpg",
+  "thumb": "img/media/25-t.jpg",
+  "cat": "afiches",
+  "titulo": "Novedad: Ley 1504 actualizada"
+ },
+ {
+  "src": "img/media/26.jpg",
+  "thumb": "img/media/26-t.jpg",
+  "cat": "prensa",
+  "titulo": "«Covid y seguridad escolar»"
+ },
+ {
+  "src": "img/media/27.jpg",
+  "thumb": "img/media/27-t.jpg",
+  "cat": "prensa",
+  "titulo": "«El viaje de egresados no es un resorte del Estado»"
+ },
+ {
+  "src": "img/media/28.jpg",
+  "thumb": "img/media/28-t.jpg",
+  "cat": "prensa",
+  "titulo": "Columna en el Diario Río Negro"
+ },
+ {
+  "src": "img/media/29.jpg",
+  "thumb": "img/media/29-t.jpg",
+  "cat": "prensa",
+  "titulo": "«El otro diagrama de Pareto»"
+ },
+ {
+  "src": "img/media/30.jpg",
+  "thumb": "img/media/30-t.jpg",
+  "cat": "prensa",
+  "titulo": "«Del club de barrio al mundo»"
+ },
+ {
+  "src": "img/media/31.jpg",
+  "thumb": "img/media/31-t.jpg",
+  "cat": "prensa",
+  "titulo": "«Desahogo»"
+ },
+ {
+  "src": "img/media/32.jpg",
+  "thumb": "img/media/32-t.jpg",
+  "cat": "prensa",
+  "titulo": "Columna de opinión"
+ },
+ {
+  "src": "img/media/33.jpg",
+  "thumb": "img/media/33-t.jpg",
+  "cat": "prensa",
+  "titulo": "Secretaría de Cultura de Cipolletti"
+ }
+]
