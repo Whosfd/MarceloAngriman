@@ -331,7 +331,7 @@ const drawArchive=()=>{const q=$('#q').value.trim().toLowerCase().normalize('NFD
  const groups=[...new Set(list.map(c=>c.anio))];
  $('#lista').innerHTML=groups.map(g=>{const l=list.filter(c=>c.anio===g);return `<h3 class="yr">${esc(g.replace('-',' – '))} <span>${l.length} columnas</span></h3><ul class="cols">${l.map(c=>item(c)).join('')}</ul>`}).join('')||'<p>No hay columnas con ese título.</p>';
  $('#count').textContent=list.length+' columnas'};
-fetch('data/columnas.json').then(r=>r.json()).then(d=>{cols=d;
+fetch('data/columnas.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{cols=d;
  const act=cols.filter(c=>c.anio===ACTUAL);
  $('#cact').innerHTML=act.map(c=>item(c)).join('');$('#cvacio').hidden=act.length>0;
   const ys=['todas',...new Set(cols.filter(c=>c.anio!==ACTUAL).map(c=>c.anio))];
@@ -341,7 +341,7 @@ $('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b
 $('#q').addEventListener('input',drawArchive);
 
 /* libros */
-fetch('data/libros.json').then(r=>r.json()).then(d=>{$('#books').innerHTML=d.map(b=>`<figure><img loading="lazy" src="${esc(b.tapa)}" alt="Tapa de ${esc(b.titulo)}"><figcaption>${esc(b.titulo)}${b.detalle?`<span>${esc(b.detalle)}</span>`:''}</figcaption></figure>`).join('')});
+fetch('data/libros.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('#books').innerHTML=d.map(b=>`<figure><img loading="lazy" src="${esc(b.tapa)}" alt="Tapa de ${esc(b.titulo)}"><figcaption>${esc(b.titulo)}${b.detalle?`<span>${esc(b.detalle)}</span>`:''}</figcaption></figure>`).join('')});
 
 /* formulario: en el sitio real se envía con Web3Forms (gratis) */
 $('#f').addEventListener('submit',async e=>{e.preventDefault();const n=$('#fnote');n.hidden=false;
