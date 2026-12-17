@@ -45,3 +45,7 @@ The form posts to Web3Forms (free tier). Get an access key at https://web3forms.
 - Photos on the Participaciones page (~35 images) and the 6 newspaper clippings on the old Columnas page.
 - The PDF "Twitch, música y pseudodeporte" is hosted on Wix (filesusr.com): download it into `docs/` and update its link before closing the Wix site.
 - The header library photo on Wix is a Wix stock image (licensed only for Wix sites), so the new header is drawn in code instead.
+
+## Add a column automatically
+
+Open a new Issue at https://github.com/Whosfd/MarceloAngriman/issues/new and paste the rionegro.com.ar link (or several) in the title. The "Agregar columna" workflow reads the title and publication date, adds it to `data/columnas.json`, commits, and closes the issue. Only the repository owner can trigger it. You can also run it from Actions > Agregar columna > Run workflow.
