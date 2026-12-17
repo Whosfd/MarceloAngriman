@@ -4,7 +4,7 @@ Plain HTML/CSS/JS. No build step, no framework, no monthly fee.
 
 ```
 index.html            all pages (Inicio, Curriculum, Libros, Columnas…, Contacto) as #sections
-data/columnas.json    every column: { titulo, url, anio }  ← newest first
+data/columnas.json    every column: { titulo, url, fecha, anio }  ← newest first
 data/libros.json      every book: { titulo, detalle, tapa }
 img/                  portrait + book covers
 .pages.yml            config for Pages CMS (optional point-and-click editor)
@@ -18,6 +18,7 @@ Open `data/columnas.json` and paste a new entry **at the top**:
  {
   "titulo": "Título de la nueva columna",
   "url": "https://www.rionegro.com.ar/opinion/...",
+  "fecha": "2026-12-20",
   "anio": "2026"
  },
 ```

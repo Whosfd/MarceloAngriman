@@ -61,11 +61,11 @@ main{max-width:1260px;margin:0 auto;padding:34px 16px 60px}
 .cols b{font:700 clamp(16px,1.9vw,21px)/1.4 Merriweather,serif}
 .cols .ar{display:flex;align-items:center;justify-content:center;width:86px;border-left:1px solid var(--line);align-self:stretch;margin:-4px 0}
 .cols svg{width:28px;height:28px;stroke:var(--teal2)}
-.cols small{display:block;color:var(--soft);font:600 13px "Source Sans 3",sans-serif;margin-top:3px}
+.cols small{display:block;color:var(--soft);font:600 14px "Source Sans 3",sans-serif;margin-top:4px}
 .yr{font-size:22px;margin:34px 0 14px;display:flex;align-items:baseline;gap:10px}
 .yr span{font:600 14px "Source Sans 3",sans-serif;color:var(--soft)}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
-.tools input{flex:1 1 240px;font:inherit;font-size:16px;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.tools input{flex:1 1 100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
 .chip{font:600 15px "Source Sans 3",sans-serif;padding:10px 16px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
 .count{color:var(--soft);font-size:15px;margin:6px 0 0}
@@ -125,7 +125,7 @@ main{padding:14px 10px 32px}.card{padding:18px 14px;border-radius:12px}.card+.ca
 .books{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 10px}
 .books figcaption{font-size:11.5px;line-height:1.25;margin-top:6px}.books figcaption span{font-size:10.5px;line-height:1.3;margin-top:2px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cols{gap:8px}.cols a{grid-template-columns:4px minmax(0,1fr) auto;gap:10px;padding:10px 0 10px 12px;border-radius:9px}.cols a::before{min-height:28px}
-.cols b{font-size:14px;line-height:1.35}.cols .ar{width:40px}.cols svg{width:20px;height:20px}
+.cols b{font-size:14px;line-height:1.35}.cols small{font-size:12px;margin-top:2px}.cols .ar{width:40px}.cols svg{width:20px;height:20px}
 .yr{font-size:18px;margin:22px auto 10px}.tools input{flex-basis:100%;min-height:42px;font-size:16px;padding:8px 12px}.chip{font-size:13px;padding:6px 12px;min-height:36px}
 .cvq li{font-size:14px;padding:5px 0 5px 16px}.cvq li::before{top:12px}summary{font-size:14px;padding:11px 2px}details ul{font-size:13.5px;padding-left:16px}
 .tl li{padding:0 0 18px 30px}.tl::before{left:8px}.tl li::before{left:8px;width:16px;height:16px}.tl h3{font-size:15px}.tl .d{font-size:12px}.tl p{font-size:14px;margin-top:4px}.tl blockquote{font-size:13.5px;padding:8px 12px}
@@ -308,7 +308,9 @@ footer{font-size:13px;padding:22px 12px}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrow='<svg viewBox="0 0 28 28" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h20M16 6l8 8-8 8"/></svg>';
-const item=(c,showYr)=>{const ext=!c.url.startsWith('#');return `<li><a href="${esc(c.url)}"${ext?' target="_blank" rel="noopener"':''}><span><b>${esc(c.titulo)}</b>${showYr?`<small>${esc(c.anio)}</small>`:''}</span><span class="ar">${arrow}</span></a></li>`};
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fdate=f=>{const[y,m,d]=String(f).split('-');return d?`${+d} ${MES[m-1]} ${y}`:''};
+const item=c=>{const ext=!c.url.startsWith('#');const f=fdate(c.fecha||'');return `<li><a href="${esc(c.url)}"${ext?' target="_blank" rel="noopener"':''}><span><b>${esc(c.titulo)}</b>${f?`<small>${esc(f)}</small>`:''}</span><span class="ar">${arrow}</span></a></li>`};
 
 
 /* vistas por hash */
