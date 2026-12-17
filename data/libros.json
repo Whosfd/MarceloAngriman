@@ -2,106 +2,175 @@
  {
   "titulo": "Historia pura",
   "detalle": "Crónicas y análisis sobre actividad física, escolar y deportiva. 2026.",
+  "anio": "2026",
   "tapa": "img/libros/historia-pura.jpg"
  },
  {
-  "titulo": "La educación irrepetible",
-  "detalle": "Crónicas y análisis de la actividad física, escolar y deportiva. Educo, 2018.",
-  "tapa": "img/libros/222a3093b8bb4f36b13961c2fa4c0218.jpg"
+  "titulo": "Hacer el bien",
+  "detalle": "Crónicas y análisis sobre actividad física, escolar y deportiva.",
+  "anio": "",
+  "tapa": "img/libros/hacer-el-bien.jpg"
  },
  {
-  "titulo": "Responsabilidad y prevención en establecimientos educativos",
-  "detalle": "Teoría y práctica, según el nuevo Código Civil y Comercial. Noveduc, 2017.",
-  "tapa": "img/libros/1e0a7675080749348fab57ba473fa16b.jpg"
- },
- {
-  "titulo": "Responsabilidad del docente, del profesor de Educación Física y en el deporte",
-  "detalle": "Legislación, doctrina y jurisprudencia. 2.ª edición. Educo.",
-  "tapa": "img/libros/1c94c6af078e4568a33b24c0b2686842.jpg"
- },
- {
-  "titulo": "Responsabilidad del docente, del profesor de Educación Física y en el deporte",
-  "detalle": "Actualizado según el Código Civil y Comercial (Ley 26.994). Educo, 2015.",
-  "tapa": "img/libros/bc13334b2b624c4e827ab09f55310079.jpg"
- },
- {
-  "titulo": "El decálogo del profesor activo",
-  "detalle": "Crónicas y análisis de la actividad física, escolar y deportiva. Educo.",
-  "tapa": "img/libros/a290873bd1044de7ba873fc05c15ee93.jpg"
- },
- {
-  "titulo": "La educación, el deporte y la actividad física en el periodismo gráfico",
-  "detalle": "Educo.",
-  "tapa": "img/libros/c35a09ab2584411b852bab13ab148669.jpg"
- },
- {
-  "titulo": "Opinar, fundar, debatir desde los valores",
-  "detalle": "",
-  "tapa": "img/libros/265473bbce524e75a15b7d97ebc02758.jpg"
- },
- {
-  "titulo": "Actividad física escolar y deportiva",
-  "detalle": "Temas de debate. Editorial Stadium.",
-  "tapa": "img/libros/6714ec168eae4f61bdf76f3d8655c311.jpg"
- },
- {
-  "titulo": "Columnas de opinión",
-  "detalle": "Sobre la actividad física escolar y deportiva. Editorial Stadium.",
-  "tapa": "img/libros/01375d4923bf47aeaaee74299fb61fdb.jpg"
- },
- {
-  "titulo": "Preguntas y respuestas",
-  "detalle": "De legislación de la actividad física, escolar y deportiva. Editorial Stadium.",
-  "tapa": "img/libros/2a9da082e77949d587b5425cb7d1aa89.jpg"
- },
- {
-  "titulo": "Responsabilidad y prevención en actividades físicas y deportivas",
-  "detalle": "Legislación, doctrina y jurisprudencia. Editorial Stadium.",
-  "tapa": "img/libros/f492d8294dd04742bd45c48e9ed0d4d8.jpg"
- },
- {
-  "titulo": "Legislación de la actividad física y el deporte",
-  "detalle": "3.ª edición corregida y aumentada. Editorial Stadium.",
-  "tapa": "img/libros/379e48e36e4a48cd9d1ab47ddad699a8.jpg"
- },
- {
-  "titulo": "Legislación de la actividad física y el deporte",
-  "detalle": "1.ª edición corregida y aumentada. Editorial Stadium.",
-  "tapa": "img/libros/08352fefde064cd4b423ee40db74efb1.jpg"
+  "titulo": "Cine y fútbol 3",
+  "detalle": "Colección Estación Cine. Participación como autor.",
+  "anio": "",
+  "tapa": "img/libros/cine-y-futbol-3.jpg"
  },
  {
   "titulo": "Procedimiento laboral de la Provincia de Río Negro",
   "detalle": "Ley 5631. Con José Luis Perada. IUS.",
-  "tapa": "img/libros/d68c2a58b9674291a4fa07a2676e261d.jpg"
+  "anio": "",
+  "tapa": "img/libros/procedimiento-laboral-rio-negro.jpg"
+ },
+ {
+  "titulo": "Tolerancia y cine",
+  "detalle": "Participación como autor.",
+  "anio": "",
+  "tapa": "img/libros/tolerancia-y-cine.jpg"
  },
  {
   "titulo": "Sumarios de jurisprudencia laboral de Río Negro y Neuquén",
   "detalle": "Con José Luis Perada. IUS.",
-  "tapa": "img/libros/7039a38729024d46bda5551236edab40.jpg"
+  "anio": "",
+  "tapa": "img/libros/sumarios-jurisprudencia.jpg"
  },
  {
-  "titulo": "Ley 1504 de procedimiento laboral de Río Negro",
-  "detalle": "Comentada y concordada. Instituto de Derecho Laboral del CAAVO. Educo.",
-  "tapa": "img/libros/04cf2e88552e4d689c17a5a35a713812.jpg"
- },
- {
-  "titulo": "Ley 921 de procedimiento laboral de Neuquén",
-  "detalle": "Coordinador general y coautor. Educo, 2017.",
-  "tapa": "img/libros/49a45da27639484581fee734e37a0fd1.jpg"
- },
- {
-  "titulo": "Selección de trabajos sobre derecho laboral",
-  "detalle": "Una mirada desde el Alto Valle de Río Negro y Neuquén. Compilador. Educo, 2016.",
-  "tapa": "img/libros/7f16082334f242b491f5ac1705ca3cd8.jpg"
- },
- {
-  "titulo": "Despido discriminatorio",
-  "detalle": "Doctrina y jurisprudencia nacional y de Río Negro y Neuquén. Coautor. Educo, 2016.",
-  "tapa": "img/libros/eb314ae83220404cb1c654fd8e3e0132.jpg"
+  "titulo": "El decálogo del profesor activo",
+  "detalle": "Crónicas y análisis de la actividad física, escolar y deportiva. Educo.",
+  "anio": "",
+  "tapa": "img/libros/decalogo-profesor-activo.jpg"
  },
  {
   "titulo": "Derecho procesal del trabajo",
   "detalle": "Colección dirigida por Mario E. Ackerman. Rubinzal-Culzoni. Participación como autor.",
-  "tapa": "img/libros/2511cd55aa9841638c5920118ea95d3d.jpg"
+  "anio": "",
+  "tapa": "img/libros/derecho-procesal-del-trabajo.jpg"
+ },
+ {
+  "titulo": "Responsabilidad del docente, del profesor de Educación Física y en el deporte",
+  "detalle": "Legislación, doctrina y jurisprudencia. 2.ª edición. Educo.",
+  "anio": "",
+  "tapa": "img/libros/responsabilidad-docente-2da.jpg"
+ },
+ {
+  "titulo": "Jurisprudencia reciente del STJRN y del TSJN en materia laboral",
+  "detalle": "Sumarios y fallos comentados. Coordinador general y coautor. Educo. 2018.",
+  "anio": "2018",
+  "tapa": "img/libros/jurisprudencia-reciente.jpg"
+ },
+ {
+  "titulo": "La educación irrepetible",
+  "detalle": "Crónicas y análisis de la actividad física, escolar y deportiva. Educo. 2018.",
+  "anio": "2018",
+  "tapa": "img/libros/la-educacion-irrepetible.jpg"
+ },
+ {
+  "titulo": "Responsabilidad y prevención en establecimientos educativos",
+  "detalle": "Teoría y práctica, según el nuevo Código Civil y Comercial. Noveduc. 2017.",
+  "anio": "2017",
+  "tapa": "img/libros/responsabilidad-establecimientos.jpg"
+ },
+ {
+  "titulo": "Ley 921 de procedimiento laboral de Neuquén",
+  "detalle": "Coordinador general, compilador y coautor. Educo. 2017.",
+  "anio": "2017",
+  "tapa": "img/libros/ley-921.jpg"
+ },
+ {
+  "titulo": "Despido discriminatorio",
+  "detalle": "Doctrina y jurisprudencia nacional y de Río Negro y Neuquén. Coautor. Educo. 2016.",
+  "anio": "2016",
+  "tapa": "img/libros/despido-discriminatorio.jpg"
+ },
+ {
+  "titulo": "Selección de trabajos sobre derecho laboral",
+  "detalle": "Una mirada desde el Alto Valle de Río Negro y Neuquén. Compilador y coautor. Educo. 2016.",
+  "anio": "2016",
+  "tapa": "img/libros/seleccion-trabajos-laboral.jpg"
+ },
+ {
+  "titulo": "Responsabilidad del docente, del profesor de Educación Física y en el deporte",
+  "detalle": "Actualizado según el Código Civil y Comercial (Ley 26.994). Educo. 2015.",
+  "anio": "2015",
+  "tapa": "img/libros/responsabilidad-docente.jpg"
+ },
+ {
+  "titulo": "Anuario IDL",
+  "detalle": "Instituto de Derecho Laboral del CAAVO. Coordinador general, compilador y coautor. Educo. 2015.",
+  "anio": "2015",
+  "tapa": "img/libros/anuario-idl.jpg"
+ },
+ {
+  "titulo": "Revista de Derecho Laboral. Actualidad",
+  "detalle": "Rubinzal-Culzoni. Artículo «Cuando las agujas de la Corte retroceden». 2015.",
+  "anio": "2015",
+  "tapa": "img/libros/revista-derecho-laboral.jpg"
+ },
+ {
+  "titulo": "Anuario 2015",
+  "detalle": "Artículos de doctrina publicados en Rubinzal Online. Rubinzal-Culzoni. 2015.",
+  "anio": "2015",
+  "tapa": "img/libros/anuario-2015-rubinzal.jpg"
+ },
+ {
+  "titulo": "La educación, el deporte y la actividad física en el periodismo gráfico",
+  "detalle": "Educo. 2014.",
+  "anio": "2014",
+  "tapa": "img/libros/periodismo-grafico.jpg"
+ },
+ {
+  "titulo": "Ley 1504 de procedimiento laboral de Río Negro",
+  "detalle": "Comentada, actualizada y concordada. Coordinador general, compilador y coautor. Educo. 2013.",
+  "anio": "2013",
+  "tapa": "img/libros/ley-1504.jpg"
+ },
+ {
+  "titulo": "Opinar, fundar, debatir desde los valores",
+  "detalle": "Actividad física, escolar y deportiva. Editorial Stadium. 2013.",
+  "anio": "2013",
+  "tapa": "img/libros/opinar-fundar-debatir.jpg"
+ },
+ {
+  "titulo": "Actividad física escolar y deportiva",
+  "detalle": "Temas de debate. Editorial Stadium. 2010.",
+  "anio": "2010",
+  "tapa": "img/libros/temas-de-debate.jpg"
+ },
+ {
+  "titulo": "Columnas de opinión",
+  "detalle": "Sobre la actividad física escolar y deportiva. Editorial Stadium. 2009.",
+  "anio": "2009",
+  "tapa": "img/libros/columnas-de-opinion.jpg"
+ },
+ {
+  "titulo": "Legislación de la actividad física y el deporte",
+  "detalle": "3.ª edición corregida y aumentada. Editorial Stadium.",
+  "anio": "",
+  "tapa": "img/libros/legislacion-3ra.jpg"
+ },
+ {
+  "titulo": "Manual del dirigente deportivo",
+  "detalle": "Coautor. Secretaría de Deportes de la Nación. 2007.",
+  "anio": "2007",
+  "tapa": "img/libros/manual-dirigente-deportivo.jpg"
+ },
+ {
+  "titulo": "Preguntas y respuestas",
+  "detalle": "De legislación de la actividad física, escolar y deportiva. Editorial Stadium. 2007.",
+  "anio": "2007",
+  "tapa": "img/libros/preguntas-y-respuestas.jpg"
+ },
+ {
+  "titulo": "Responsabilidad y prevención en actividades físicas y deportivas",
+  "detalle": "Legislación, doctrina y jurisprudencia. Editorial Stadium. 2005.",
+  "anio": "2005",
+  "tapa": "img/libros/responsabilidad-actividades.jpg"
+ },
+ {
+  "titulo": "Legislación de la actividad física y el deporte",
+  "detalle": "1.ª edición. Editorial Stadium. 2003.",
+  "anio": "2003",
+  "tapa": "img/libros/legislacion-1ra.jpg"
  }
 ]
