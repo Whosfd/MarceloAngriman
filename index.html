@@ -40,7 +40,24 @@ nav a{flex:none;color:#fff;text-decoration:none;padding:20px 16px 17px;font-size
 nav a:hover{background:rgba(255,255,255,.07)}
 nav a[aria-current]{font-weight:700;border-bottom-color:#2f9a8f}
 main{max-width:1260px;margin:0 auto;padding:34px 16px 60px}
-.view{display:none}.view.on{display:block}
+.view{display:none}.view.on{display:block;animation:fu .4s cubic-bezier(.2,.7,.3,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+@keyframes zi{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+nav a{transition:background-color .2s,border-color .3s}
+.chip{transition:background-color .25s,color .25s,border-color .25s,transform .15s}
+.chip:hover{border-color:var(--teal2)}
+.chip:active{transform:scale(.95)}
+#lista.anim>*,#gal>button{animation:fu .35s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*35ms)}
+.books img{transition:transform .25s,box-shadow .25s}
+.books figure:hover img{transform:translateY(-4px);box-shadow:-3px 0 0 rgba(0,0,0,.25) inset,0 14px 24px rgba(40,25,10,.3)}
+.gal button{transition:transform .2s,box-shadow .2s}
+.gal button:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.12)}
+details[open] ul{animation:fu .3s ease both}
+summary::after{transition:transform .25s}
+nav.open .in{animation:fu .25s ease both}
+#lb[open]{animation:fi .2s ease}
+#lb img{animation:zi .25s ease}
 .card{background:var(--paper);border-radius:18px;border:1px solid #ece8e1;box-shadow:0 4px 24px rgba(0,0,0,.06);padding:clamp(22px,4vw,54px)}
 .card+.card{margin-top:26px}
 .ttl{text-align:center;font-size:clamp(26px,3.6vw,40px);font-weight:700}
@@ -157,7 +174,7 @@ article h2{font-size:22px}article p{font-size:15px}
 form{gap:12px}label{font-size:14px}form textarea{min-height:120px}
 footer{font-size:13px;padding:22px 12px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -364,7 +381,7 @@ const ACTUAL='2026';let cols=[],yr='todas';
 const drawArchive=()=>{const q=$('#q').value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  const list=cols.filter(c=>c.anio!==ACTUAL&&(yr==='todas'||c.anio===yr)&&(!q||c.titulo.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q)));
  const groups=[...new Set(list.map(c=>c.anio))];
- $('#lista').innerHTML=groups.map(g=>{const l=list.filter(c=>c.anio===g);return `<h3 class="yr">${esc(g.replace('-',' – '))} <span>${l.length} columnas</span></h3><ul class="cols">${l.map(c=>item(c)).join('')}</ul>`}).join('')||'<p>No hay columnas con ese título.</p>';
+ $('#lista').innerHTML=groups.map(g=>{const l=list.filter(c=>c.anio===g);return `<h3 class="yr" style="--i:${Math.min(groups.indexOf(g),8)}">${esc(g.replace('-',' – '))} <span>${l.length} columnas</span></h3><ul class="cols" style="--i:${Math.min(groups.indexOf(g),8)}">${l.map(c=>item(c)).join('')}</ul>`}).join('')||'<p>No hay columnas con ese título.</p>';
  $('#count').textContent=list.length+' columnas'};
 fetch('data/columnas.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{cols=d;
  const act=cols.filter(c=>c.anio===ACTUAL);
@@ -372,8 +389,8 @@ fetch('data/columnas.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{cols=d
   const ys=['todas',...new Set(cols.filter(c=>c.anio!==ACTUAL).map(c=>c.anio))];
  $('#chips').innerHTML=ys.map(y=>`<button class="chip" type="button" data-y="${esc(y)}" aria-pressed="${y===yr}">${y==='todas'?'Todas':esc(y.replace('-',' – '))}</button>`).join('');
  drawArchive()});
-$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;yr=b.dataset.y;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));drawArchive()});
-$('#q').addEventListener('input',drawArchive);
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;yr=b.dataset.y;$('#lista').classList.add('anim');document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));drawArchive()});
+$('#q').addEventListener('input',()=>{$('#lista').classList.remove('anim');drawArchive()});
 
 /* libros */
 fetch('data/libros.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('#books').innerHTML=d.map(b=>`<figure><img loading="lazy" src="${esc(b.tapa)}" alt="Tapa de ${esc(b.titulo)}"><figcaption>${esc(b.titulo)}${b.detalle?`<span>${esc(b.detalle)}</span>`:''}</figcaption></figure>`).join('')});
@@ -381,8 +398,8 @@ fetch('data/libros.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('#book
 /* media */
 let med=[],mcat='fotos',mshown=[],mi=0;const CAT={fotos:'Fotos',afiches:'Afiches',prensa:'Prensa'};
 const drawMedia=()=>{mshown=med.filter(m=>mcat==='todo'||m.cat===mcat);
- $('#gal').innerHTML=mshown.map((m,i)=>`<button type="button" data-i="${i}"><img loading="lazy" src="${esc(m.thumb)}" alt="${esc(m.titulo)}"><span>${esc(m.titulo)}</span></button>`).join('')};
-const openLb=i=>{mi=(i+mshown.length)%mshown.length;const m=mshown[mi];$('#lb img').src=m.src;$('#lb img').alt=m.titulo;$('#lb figcaption').textContent=m.titulo;if(!$('#lb').open)$('#lb').showModal()};
+ $('#gal').innerHTML=mshown.map((m,i)=>`<button type="button" data-i="${i}" style="--i:${Math.min(i,10)}"><img loading="lazy" src="${esc(m.thumb)}" alt="${esc(m.titulo)}"><span>${esc(m.titulo)}</span></button>`).join('')};
+const openLb=i=>{mi=(i+mshown.length)%mshown.length;const m=mshown[mi];const im=$('#lb img');im.style.animation='none';im.offsetWidth;im.style.animation='';im.src=m.src;$('#lb img').alt=m.titulo;$('#lb figcaption').textContent=m.titulo;if(!$('#lb').open)$('#lb').showModal()};
 fetch('data/media.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{med=d;
  $('#mchips').innerHTML=Object.keys(CAT).map(k=>`<button class="chip" type="button" data-c="${k}" aria-pressed="${k===mcat}">${CAT[k]}</button>`).join('');drawMedia()});
 $('#mchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;mcat=b.dataset.c;$('#mchips').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));drawMedia()});
