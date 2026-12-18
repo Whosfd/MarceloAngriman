@@ -48,11 +48,11 @@ nav a{transition:background-color .2s,border-color .3s}
 .chip{transition:background-color .25s,color .25s,border-color .25s,transform .15s}
 .chip:hover{border-color:var(--teal2)}
 .chip:active{transform:scale(.95)}
-#lista.anim>*,#gal>button{animation:fu .35s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*35ms)}
+#lista.anim>*,#gal>*{animation:fu .35s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*35ms)}
 .books img{transition:transform .25s,box-shadow .25s}
 .books figure:hover img{transform:translateY(-4px);box-shadow:-3px 0 0 rgba(0,0,0,.25) inset,0 14px 24px rgba(40,25,10,.3)}
-.gal button{transition:transform .2s,box-shadow .2s}
-.gal button:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.12)}
+.gal button,.gal a{transition:transform .2s,box-shadow .2s}
+.gal button:hover,.gal a:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.12)}
 details[open] ul{animation:fu .3s ease both}
 summary::after{transition:transform .25s}
 nav.open .in{animation:fu .25s ease both}
@@ -126,7 +126,7 @@ details li{margin:4px 0}
 .tl blockquote{margin:10px 0 0;padding:10px 16px;border-left:3px solid var(--line);font:italic 16px/1.6 Merriweather,serif;color:var(--soft)}
 /* media */
 .gal{columns:4 220px;column-gap:14px;margin-top:18px}
-.gal button{display:block;width:100%;margin:0 0 14px;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in;break-inside:avoid;text-align:left;font:inherit;color:inherit}
+.gal button,.gal a{display:block;width:100%;margin:0 0 14px;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in;break-inside:avoid;text-align:left;font:inherit;color:inherit}
 .gal img{display:block;width:100%;height:auto}
 .gal span{display:block;padding:8px 10px;font-size:14px;line-height:1.35;color:var(--soft)}
 #lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
@@ -137,7 +137,7 @@ details li{margin:4px 0}
 #lb figcaption{color:#eee;margin-top:10px;font-size:15px}
 #lb button{background:none;border:0;color:#fff;cursor:pointer;font-size:44px;line-height:1;padding:10px 16px}
 .lbx{position:absolute;top:8px;right:8px}
-@media(max-width:600px){.gal{columns:2;column-gap:8px}.gal button{margin-bottom:8px}.gal span{font-size:11.5px;padding:5px 7px}#lb figure{max-width:100vw}.lbn{position:absolute;bottom:10px}.lbp{left:10px}.lbs{right:10px}}
+@media(max-width:600px){.gal{columns:2;column-gap:8px}.gal button,.gal a{margin-bottom:8px}.gal span{font-size:11.5px;padding:5px 7px}#lb figure{max-width:100vw}.lbn{position:absolute;bottom:10px}.lbp{left:10px}.lbs{right:10px}}
 /* artículo */
 article{max-width:68ch;margin:auto}
 article h2{font-size:clamp(26px,3.5vw,36px)}
@@ -200,7 +200,7 @@ footer{font-size:13px;padding:22px 12px}
 <section class="view" id="v-inicio">
  <div class="card">
   <div class="hero">
-   <img src="img/marcelo2.jpg" alt="Marcelo Angriman dando una charla frente a una proyección">
+   <img src="img/marcelo3.jpg" alt="Marcelo Angriman leyendo un libro en su biblioteca">
    <span class="vr" aria-hidden="true"></span>
    <div>
     <ul>
@@ -212,7 +212,7 @@ footer{font-size:13px;padding:22px 12px}
    </div>
   </div>
   <div class="bio">
-   <p>Marcelo Antonio Angriman es Abogado y Procurador (UBA, 1989), Profesor Nacional de Educación Física (INEF Gral. Belgrano, 1988) y Entrenador Nacional de Handball (I.N.D., 1989). Es asesor legal sobre temas educativos, de la actividad física y el deporte.<br>Es columnista del Diario Río Negro y disertante en congresos, jornadas y charlas. Actualmente vive en la ciudad de Cipolletti.</p>
+   <p>Marcelo Antonio Angriman es Abogado y Procurador (UBA, 1989), Profesor Nacional de Educación Física (INEF Gral. Belgrano, 1988) y Entrenador Nacional de Handball (I.N.D., 1989). Es asesor legal sobre temas educativos, de la actividad física y el deporte.<br>Es columnista del Diario Río Negro, integra el staff de la <a href="https://revistastadium.com/" target="_blank" rel="noopener">Revista Stadium</a> y es disertante en congresos, jornadas y charlas. Actualmente vive en la ciudad de Cipolletti.</p>
   </div>
   <div class="mail"><svg viewBox="0 0 30 22" fill="none" stroke-width="1.8"><rect x="1" y="1" width="28" height="20" rx="2"/><path d="M1 2l14 11L29 2"/></svg><a href="mailto:angrimanmarcelo@gmail.com">angrimanmarcelo@gmail.com</a></div>
  </div>
@@ -285,6 +285,8 @@ footer{font-size:13px;padding:22px 12px}
   <p class="lead">Congresos, charlas, presentaciones de libros y entrevistas.</p>
   <ul class="tl">
    <li><span class="d">4 de diciembre de 2026</span><h3>Presentación del libro «Historia pura»</h3><p>Una radiografía sobre educación, derecho y deporte. <a href="https://www.rionegro.com.ar/lecton/de-las-aulas-a-las-canchas-marcelo-angriman-presento-historia-pura-una-radiografia-urgente-sobre-educacion-derecho-y-deporte/" target="_blank" rel="noopener">Nota en el Diario Río Negro</a></p></li>
+   <li><span class="d">28 de agosto y 4 de septiembre de 2026 · Cipolletti</span><h3>Jornadas «Saber para no temer»</h3><p>Capacitación «Herramientas legales para el ejercicio de la docencia», en el auditorio del Sindicato de Luz y Fuerza, organizada por la Municipalidad de Cipolletti. Las jornadas fueron declaradas de interés municipal permanente. <a href="https://www.instagram.com/reels/DXW8dsdkReo/" target="_blank" rel="noopener">Video en Instagram</a></p></li>
+   <li><span class="d">10 de abril de 2026 · Neuquén</span><h3>Presentación de «Responsabilidad del docente, del profesor de Educación Física y en el deporte»</h3><p>En la librería Lecton del Diario Río Negro. <a href="docs/lecton-2026-04-04.pdf" target="_blank" rel="noopener">Nota «Educar para prevenir tragedias» (PDF)</a></p></li>
    <li><span class="d">2019</span><h3>Reportaje en LU 19</h3><p>Entrevista radial del 4 de julio de 2019.</p></li>
    <li><span class="d">Diálogo Laboral</span><h3>Marcelo Angriman entrevista a Raúl Horacio Ojeda</h3><p><a href="https://www.youtube.com/watch?v=y4PGGI54vW0">Charla en YouTube</a> · <a href="https://www.instagram.com/dialogo.laboral/">Instagram</a> · <a href="https://www.facebook.com/Dialogo-Laboral-101036874823466">Facebook</a></p></li>
    <li><span class="d">Congreso</span><h3>Cierre del VII Congreso Nacional de la Actividad Física</h3><p>Conferencia: «El decálogo del profesor activo».</p></li>
@@ -398,14 +400,14 @@ fetch('data/libros.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('#book
 /* media */
 let med=[],mcat='fotos',mshown=[],mi=0;const CAT={fotos:'Fotos',afiches:'Afiches',prensa:'Prensa'};
 const drawMedia=()=>{mshown=med.filter(m=>mcat==='todo'||m.cat===mcat);
- $('#gal').innerHTML=mshown.map((m,i)=>`<button type="button" data-i="${i}" style="--i:${Math.min(i,10)}"><img loading="lazy" src="${esc(m.thumb)}" alt="${esc(m.titulo)}"><span>${esc(m.titulo)}</span></button>`).join('')};
-const openLb=i=>{mi=(i+mshown.length)%mshown.length;const m=mshown[mi];const im=$('#lb img');im.style.animation='none';im.offsetWidth;im.style.animation='';im.src=m.src;$('#lb img').alt=m.titulo;$('#lb figcaption').textContent=m.titulo;if(!$('#lb').open)$('#lb').showModal()};
+ $('#gal').innerHTML=mshown.map((m,i)=>(m.href?`<a href="${esc(m.href)}" target="_blank" rel="noopener" style="--i:${Math.min(i,10)}">`:`<button type="button" data-i="${i}" style="--i:${Math.min(i,10)}">`)+`<img loading="lazy" src="${esc(m.thumb)}" alt="${esc(m.titulo)}"><span>${esc(m.titulo)}</span>`+(m.href?'</a>':'</button>')).join('')};
+const openLb=(i,d=1)=>{mi=(i+mshown.length)%mshown.length;if(mshown[mi].href&&mshown.some(m=>!m.href))return openLb(mi+d,d);const m=mshown[mi];const im=$('#lb img');im.style.animation='none';im.offsetWidth;im.style.animation='';im.src=m.src;$('#lb img').alt=m.titulo;$('#lb figcaption').textContent=m.titulo;if(!$('#lb').open)$('#lb').showModal()};
 fetch('data/media.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{med=d;
  $('#mchips').innerHTML=Object.keys(CAT).map(k=>`<button class="chip" type="button" data-c="${k}" aria-pressed="${k===mcat}">${CAT[k]}</button>`).join('');drawMedia()});
 $('#mchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;mcat=b.dataset.c;$('#mchips').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));drawMedia()});
 $('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(b)openLb(+b.dataset.i)});
-$('#lb').addEventListener('click',e=>{if(e.target.closest('.lbp'))openLb(mi-1);else if(e.target.closest('.lbs'))openLb(mi+1);else if(e.target.closest('.lbx')||e.target===$('#lb'))$('#lb').close()});
-$('#lb').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')openLb(mi-1);if(e.key==='ArrowRight')openLb(mi+1)});
+$('#lb').addEventListener('click',e=>{if(e.target.closest('.lbp'))openLb(mi-1,-1);else if(e.target.closest('.lbs'))openLb(mi+1);else if(e.target.closest('.lbx')||e.target===$('#lb'))$('#lb').close()});
+$('#lb').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')openLb(mi-1,-1);if(e.key==='ArrowRight')openLb(mi+1)});
 
 /* formulario: en el sitio real se envía con Web3Forms (gratis) */
 $('#f').addEventListener('submit',async e=>{e.preventDefault();const n=$('#fnote');n.hidden=false;

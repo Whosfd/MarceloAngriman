@@ -1,5 +1,53 @@
 [
  {
+  "src": "img/media/a4caf17c3b.jpg",
+  "thumb": "img/media/a4caf17c3b-t.jpg",
+  "cat": "fotos",
+  "titulo": "Jornada «Saber para no temer», Cipolletti"
+ },
+ {
+  "src": "img/media/7a66a56699.jpg",
+  "thumb": "img/media/7a66a56699-t.jpg",
+  "cat": "fotos",
+  "titulo": "Disertando en la jornada «Saber para no temer»"
+ },
+ {
+  "src": "img/media/4598886bac.jpg",
+  "thumb": "img/media/4598886bac-t.jpg",
+  "cat": "fotos",
+  "titulo": "Auditorio de la jornada «Saber para no temer»"
+ },
+ {
+  "src": "img/media/c3fa4d96a4.jpg",
+  "thumb": "img/media/c3fa4d96a4-t.jpg",
+  "cat": "fotos",
+  "titulo": "Presentación de «Historia pura», Neuquén, noviembre de 2026"
+ },
+ {
+  "src": "img/media/48334db6e7.jpg",
+  "thumb": "img/media/48334db6e7-t.jpg",
+  "cat": "fotos",
+  "titulo": "Charla en una librería"
+ },
+ {
+  "src": "img/media/408b34c167.jpg",
+  "thumb": "img/media/408b34c167-t.jpg",
+  "cat": "fotos",
+  "titulo": "En la Municipalidad de Cipolletti"
+ },
+ {
+  "src": "img/media/aefb6638a6.jpg",
+  "thumb": "img/media/aefb6638a6-t.jpg",
+  "cat": "fotos",
+  "titulo": "Encuentro con docentes"
+ },
+ {
+  "src": "img/media/7025e5e55f.jpg",
+  "thumb": "img/media/7025e5e55f-t.jpg",
+  "cat": "fotos",
+  "titulo": "Con docentes y estudiantes"
+ },
+ {
   "src": "img/media/cc4dc9e781.jpg",
   "thumb": "img/media/cc4dc9e781-t.jpg",
   "cat": "fotos",
@@ -46,6 +94,12 @@
   "thumb": "img/media/ea571676ce-t.jpg",
   "cat": "fotos",
   "titulo": "Encuentro"
+ },
+ {
+  "src": "img/media/913e22db14.jpg",
+  "thumb": "img/media/913e22db14-t.jpg",
+  "cat": "afiches",
+  "titulo": "«Saber para no temer»: herramientas legales para el ejercicio de la docencia, Cipolletti 2026"
  },
  {
   "src": "img/media/a9e63f9a8b.jpg",
@@ -130,6 +184,13 @@
   "thumb": "img/media/88fe9049d2-t.jpg",
   "cat": "afiches",
   "titulo": "Novedad: Ley 1504 actualizada"
+ },
+ {
+  "src": "img/media/7c548ea653.jpg",
+  "thumb": "img/media/7c548ea653-t.jpg",
+  "cat": "prensa",
+  "titulo": "«Educar para prevenir tragedias», suplemento Lecton, Diario Río Negro, 4 de abril de 2026 (PDF)",
+  "href": "docs/lecton-2026-04-04.pdf"
  },
  {
   "src": "img/media/a58849bb99.jpg",
