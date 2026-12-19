@@ -1,21 +1,99 @@
 [
  {
+  "src": "img/media/7c17653ccd.jpg",
+  "thumb": "img/media/7c17653ccd-t.jpg",
+  "cat": "fotos",
+  "titulo": "Congreso Provincial de Educación Física. Neuquén, noviembre de 2026"
+ },
+ {
+  "src": "img/media/c418db814c.jpg",
+  "thumb": "img/media/c418db814c-t.jpg",
+  "cat": "fotos",
+  "titulo": "Congreso Provincial de Educación Física. Neuquén, noviembre de 2026"
+ },
+ {
+  "src": "img/media/e9a55ab1a1.jpg",
+  "thumb": "img/media/e9a55ab1a1-t.jpg",
+  "cat": "fotos",
+  "titulo": "Encuentro de representantes y directivos de establecimientos educativos. Hotel Howard Johnson. Neuquén"
+ },
+ {
+  "src": "img/media/caad866cde.jpg",
+  "thumb": "img/media/caad866cde-t.jpg",
+  "cat": "fotos",
+  "titulo": "En FECEN"
+ },
+ {
+  "src": "img/media/4d64d4598b.jpg",
+  "thumb": "img/media/4d64d4598b-t.jpg",
+  "cat": "fotos",
+  "titulo": "En FECEN"
+ },
+ {
+  "src": "img/media/04aa756a01.jpg",
+  "thumb": "img/media/04aa756a01-t.jpg",
+  "cat": "fotos",
+  "titulo": "Homenaje a la Prof. María Laura Abita. Escuela 165. Cipolletti"
+ },
+ {
+  "src": "img/media/1af1298bf9.jpg",
+  "thumb": "img/media/1af1298bf9-t.jpg",
+  "cat": "fotos",
+  "titulo": "Instituto Ceferino Namuncurá. Cinco Saltos"
+ },
+ {
+  "src": "img/media/fdb0834a97.jpg",
+  "thumb": "img/media/fdb0834a97-t.jpg",
+  "cat": "fotos",
+  "titulo": "Universidad Católica de Santa Fe"
+ },
+ {
+  "src": "img/media/399e18bd02.jpg",
+  "thumb": "img/media/399e18bd02-t.jpg",
+  "cat": "fotos",
+  "titulo": "CCC Cipolletti"
+ },
+ {
+  "src": "img/media/81c320ec03.jpg",
+  "thumb": "img/media/81c320ec03-t.jpg",
+  "cat": "fotos",
+  "titulo": "Sala de Profesores, Facultad de Derecho. Universidad de Buenos Aires"
+ },
+ {
+  "src": "img/media/b54a31e004.jpg",
+  "thumb": "img/media/b54a31e004-t.jpg",
+  "cat": "fotos",
+  "titulo": "Sala de Profesores, Facultad de Derecho. Universidad de Buenos Aires"
+ },
+ {
+  "src": "img/media/edef1c1ac5.jpg",
+  "thumb": "img/media/edef1c1ac5-t.jpg",
+  "cat": "fotos",
+  "titulo": "«Responsabilidad del docente…» en la Librería Esteban Sanz. Puerta del Sol, Madrid"
+ },
+ {
+  "src": "img/media/6c51e540fa.jpg",
+  "thumb": "img/media/6c51e540fa-t.jpg",
+  "cat": "fotos",
+  "titulo": "Librería Esteban Sanz. Puerta del Sol, Madrid"
+ },
+ {
   "src": "img/media/a4caf17c3b.jpg",
   "thumb": "img/media/a4caf17c3b-t.jpg",
   "cat": "fotos",
-  "titulo": "Jornada «Saber para no temer», Cipolletti"
+  "titulo": "Capacitación «Saber para no temer». Auditorio Luz y Fuerza. Cipolletti"
  },
  {
   "src": "img/media/7a66a56699.jpg",
   "thumb": "img/media/7a66a56699-t.jpg",
   "cat": "fotos",
-  "titulo": "Disertando en la jornada «Saber para no temer»"
+  "titulo": "Presentación en el Concejo Deliberante de Cipolletti. Declaración de interés del curso de capacitación"
  },
  {
   "src": "img/media/4598886bac.jpg",
   "thumb": "img/media/4598886bac-t.jpg",
   "cat": "fotos",
-  "titulo": "Auditorio de la jornada «Saber para no temer»"
+  "titulo": "Capacitación «Saber para no temer». Auditorio Luz y Fuerza. Cipolletti"
  },
  {
   "src": "img/media/c3fa4d96a4.jpg",
@@ -27,7 +105,7 @@
   "src": "img/media/48334db6e7.jpg",
   "thumb": "img/media/48334db6e7-t.jpg",
   "cat": "fotos",
-  "titulo": "Charla en una librería"
+  "titulo": "Presentación de «Responsabilidad del docente…» (3.ª reedición). Librería Lecton, Diario Río Negro. Neuquén"
  },
  {
   "src": "img/media/408b34c167.jpg",
@@ -39,7 +117,7 @@
   "src": "img/media/aefb6638a6.jpg",
   "thumb": "img/media/aefb6638a6-t.jpg",
   "cat": "fotos",
-  "titulo": "Encuentro con docentes"
+  "titulo": "Presentación de «Responsabilidad del docente…» y jornada debate. Universidad de Flores. Cipolletti"
  },
  {
   "src": "img/media/7025e5e55f.jpg",
@@ -57,31 +135,31 @@
   "src": "img/media/83b5009e04.jpg",
   "thumb": "img/media/83b5009e04-t.jpg",
   "cat": "fotos",
-  "titulo": "Conferencia"
+  "titulo": "Clausura del Congreso Internacional de la Actividad Física. Tema: «El decálogo del profesor activo». CCC Cipolletti"
  },
  {
   "src": "img/media/182845aceb.jpg",
   "thumb": "img/media/182845aceb-t.jpg",
   "cat": "fotos",
-  "titulo": "Disertando en un congreso"
+  "titulo": "Clausura del Congreso Internacional de la Actividad Física. Tema: «El decálogo del profesor activo». CCC Cipolletti"
  },
  {
   "src": "img/media/1015db5c0e.jpg",
   "thumb": "img/media/1015db5c0e-t.jpg",
   "cat": "fotos",
-  "titulo": "«Profesor activo, alumno agradecido»"
+  "titulo": "Cierre del Congreso de Cinco Saltos. Tema: «Profesor activo, alumno agradecido»"
  },
  {
   "src": "img/media/e9c098f1a2.jpg",
   "thumb": "img/media/e9c098f1a2-t.jpg",
   "cat": "fotos",
-  "titulo": "Disertación"
+  "titulo": "Disertación en AME Río Negro. Cipolletti"
  },
  {
   "src": "img/media/6796656b63.jpg",
   "thumb": "img/media/6796656b63-t.jpg",
   "cat": "fotos",
-  "titulo": "Público en la disertación"
+  "titulo": "Disertación en AME Río Negro. Cipolletti"
  },
  {
   "src": "img/media/336597c8c8.jpg",
@@ -93,7 +171,7 @@
   "src": "img/media/ea571676ce.jpg",
   "thumb": "img/media/ea571676ce-t.jpg",
   "cat": "fotos",
-  "titulo": "Encuentro"
+  "titulo": "Clausura del Congreso Internacional de la Actividad Física. Tema: «El decálogo del profesor activo». CCC Cipolletti"
  },
  {
   "src": "img/media/913e22db14.jpg",
