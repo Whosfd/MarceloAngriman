@@ -6,6 +6,12 @@
   "anio": "2026"
  },
  {
+  "titulo": "El deporte y las apuestas online, como el agua y el aceite",
+  "url": "https://www.rionegro.com.ar/opinion/el-deporte-y-las-apuestas-online-como-el-agua-y-el-aceite-4820369/",
+  "fecha": "2026-12-01",
+  "anio": "2026"
+ },
+ {
   "titulo": "La camiseta del negocio deportivo",
   "url": "https://www.rionegro.com.ar/opinion/la-camiseta-del-negocio-deportivo-4763991/",
   "fecha": "2026-10-19",
@@ -351,12 +357,6 @@
   "titulo": "La imprudencia en la montaña se paga",
   "url": "https://www.rionegro.com.ar/opinion/cuando-la-imprudencia-en-la-montana-se-paga-3055165/",
   "fecha": "2023-08-03",
-  "anio": "2023"
- },
- {
-  "titulo": "Twitch, música y pseudodeporte",
-  "url": "https://9b3d33bc-a3c9-4cb9-8de5-cf9c15c2c00f.filesusr.com/ugd/3e58ee_1354127c1c484d789c77ae325093a331.pdf",
-  "fecha": "",
   "anio": "2023"
  },
  {
@@ -964,5 +964,11 @@
   "url": "https://www.rionegro.com.ar/columnistas/la-seleccion-como-punto-de-encuentro-GB3704800",
   "fecha": "2017-10-11",
   "anio": "2017"
+ },
+ {
+  "titulo": "Twitch, música y pseudodeporte",
+  "url": "https://9b3d33bc-a3c9-4cb9-8de5-cf9c15c2c00f.filesusr.com/ugd/3e58ee_1354127c1c484d789c77ae325093a331.pdf",
+  "fecha": "",
+  "anio": "2023"
  }
 ]
