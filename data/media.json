@@ -165,7 +165,7 @@
   "src": "img/media/336597c8c8.jpg",
   "thumb": "img/media/336597c8c8-t.jpg",
   "cat": "fotos",
-  "titulo": "Auditorio"
+  "titulo": "En el auditorio de la Universidad Católica de Santa Fe"
  },
  {
   "src": "img/media/ea571676ce.jpg",
@@ -262,6 +262,13 @@
   "thumb": "img/media/88fe9049d2-t.jpg",
   "cat": "afiches",
   "titulo": "Novedad: Ley 1504 actualizada"
+ },
+ {
+  "src": "img/media/3f44c7a622.jpg",
+  "thumb": "img/media/3f44c7a622-t.jpg",
+  "cat": "prensa",
+  "titulo": "Declaración de interés del libro «Historia pura». Concejo Deliberante de Neuquén (PDF)",
+  "href": "docs/declaracion-interes-historia-pura-concejo-neuquen.pdf"
  },
  {
   "src": "img/media/7c548ea653.jpg",
