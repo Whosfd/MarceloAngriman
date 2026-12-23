@@ -7,6 +7,11 @@ on:
     - cron: '0 12 * * *'
     - cron: '0 0 * * *'
   workflow_dispatch:
+    inputs:
+      detalle:
+        description: 'Mostrar en el registro todas las notas encontradas'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -21,6 +26,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Buscar y agregar
+        env:
+          DETALLE: ${{ github.event.inputs.detalle == 'true' && '1' || '' }}
         run: python3 scripts/buscar_columnas.py
       - name: Guardar y publicar
         run: |
