@@ -31,8 +31,10 @@ jobs:
         run: python3 scripts/buscar_columnas.py
       - name: Guardar y publicar
         run: |
-          if git diff --quiet; then echo "Sin columnas nuevas"; exit 0; fi
+          git add -A data
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Nueva columna (automático)"
+          if git diff --cached --quiet -- data/columnas.json; then MSG="Notas revisadas"; else MSG="Nueva columna (automático)"; fi
+          git commit -m "$MSG"
           git push
