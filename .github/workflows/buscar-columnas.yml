@@ -1,17 +1,24 @@
 name: Buscar columnas nuevas
 
-# Todos los días a las 9:00 y a las 21:00 (hora de Argentina) revisa la sección
-# Opinión del Diario Río Negro y agrega las columnas nuevas de Marcelo Angriman.
+# Cada 3 horas revisa todas las notas de Opinión publicadas en el Diario Río Negro
+# en los últimos 10 días y agrega las columnas nuevas de Marcelo Angriman.
+# Si el diario no responde, el proceso falla y GitHub avisa por mail.
 on:
   schedule:
-    - cron: '0 12 * * *'
-    - cron: '0 0 * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
     inputs:
       detalle:
         description: 'Mostrar en el registro todas las notas encontradas'
         type: boolean
         default: false
+      probar:
+        description: 'Solo probar: mostrar las columnas de Marcelo que encuentra, sin guardar nada'
+        type: boolean
+        default: false
+      dias:
+        description: 'Cuántos días hacia atrás revisar'
+        default: '10'
 
 permissions:
   contents: write
@@ -28,8 +35,11 @@ jobs:
       - name: Buscar y agregar
         env:
           DETALLE: ${{ github.event.inputs.detalle == 'true' && '1' || '' }}
+          PROBAR: ${{ github.event.inputs.probar == 'true' && '1' || '' }}
+          DIAS: ${{ github.event.inputs.dias || '10' }}
         run: python3 scripts/buscar_columnas.py
       - name: Guardar y publicar
+        if: success() || failure()
         run: |
           git add -A data
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
@@ -37,4 +47,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git diff --cached --quiet -- data/columnas.json; then MSG="Notas revisadas"; else MSG="Nueva columna (automático)"; fi
           git commit -m "$MSG"
-          git push
+          for i in 1 2 3 4; do git pull -q --rebase && git push && exit 0; sleep $((i*10)); done; exit 1
