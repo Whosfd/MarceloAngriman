@@ -6,22 +6,9 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
-          for u in \
-            "https://www.rionegro.com.ar/wp-json/wp/v2/posts?search=Angriman&per_page=5" \
-            "https://www.rionegro.com.ar/?s=Angriman" \
-            "https://www.rionegro.com.ar/feed/" \
-            "https://www.rionegro.com.ar/opinion/feed/" \
-            "https://www.rionegro.com.ar/author/marcelo-angriman/" \
-            "https://www.rionegro.com.ar/autor/marcelo-angriman/" \
-            "https://www.rionegro.com.ar/tag/marcelo-angriman/" \
-            "https://www.rionegro.com.ar/sitemap.xml" \
-            "https://www.rionegro.com.ar/sitemap_index.xml" \
-            "https://www.rionegro.com.ar/robots.txt" \
-            "https://www.rionegro.com.ar/opinion/page/2/" \
-            "https://news.google.com/rss/search?q=%22Marcelo+Angriman%22&hl=es-419&gl=AR&ceid=AR:es-419" \
-            "https://www.bing.com/news/search?q=%22Marcelo+Angriman%22&format=rss" \
-            ; do
-            echo "=== $u"; curl -sL -A "$UA" -o /tmp/o -w "%{http_code} %{content_type} %{size_download}\n" "$u"; head -c 600 /tmp/o | tr '\n' ' '; echo
-            grep -oiE "angriman[^<]{0,80}|https://www\.rionegro\.com\.ar/[a-z0-9/_-]+" /tmp/o | sort -u | head -15
-          done
-          curl -sL -A "$UA" https://www.rionegro.com.ar/opinion/el-olimpia-de-oro-y-de-paredes/ | grep -oiE '(author|autor|byline)[^>]{0,200}' | head -20
+          curl -sL -A "$UA" https://www.rionegro.com.ar/sitemap.xml | grep -oE "<loc>[^<]+" | head -5
+          echo ===REST; curl -sL -A "$UA" "https://www.rionegro.com.ar/wp-json/wp/v2/posts?search=Angriman&per_page=20&orderby=date&_fields=link,date" | grep -oE '"(link|date)":"[^"]+' 
+          echo ===REST2; curl -sL -A "$UA" "https://www.rionegro.com.ar/wp-json/wp/v2/posts?search=Olimpia%20de%20Oro%20Paredes&per_page=5&_fields=link,date,author,content" | head -c 3000
+          echo ===AUTFEED; curl -sL -A "$UA" https://www.rionegro.com.ar/autor/marcelo-angriman/feed/ | grep -oE "<link>[^<]+|<pubDate>[^<]+" | head -12
+          echo ===SEARCH; curl -sL -A "$UA" "https://www.rionegro.com.ar/?s=Angriman" | grep -oE 'https://www\.rionegro\.com\.ar/opinion/[a-z0-9-]+/?' | sort -u
+          D=$(date -u +%Y-%m-%d); echo ===DAY; curl -sL -A "$UA" https://www.rionegro.com.ar/sitemap.xml | grep -oE "<loc>[^<]+" | grep -E "2026.*12.*2[78]" | head
