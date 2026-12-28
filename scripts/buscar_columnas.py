@@ -19,7 +19,7 @@ FUENTES = [
 ]
 REVISADAS = ac.DATA.parent / 'revisadas.json'
 FIRMA = re.compile(r'Marcelo\s+(Antonio\s+)?Angriman', re.I)
-NOTA = re.compile(r'https://www\.rionegro\.com\.ar/(?:[a-z0-9\-]+/)*[a-z0-9\-]+-\d{6,}/?')
+NOTA = re.compile(r'https://www\.rionegro\.com\.ar/(?:opinion/[a-z0-9\-]{12,}|(?:[a-z0-9\-]+/)*[a-z0-9\-]+-\d{6,})/?(?=["\'<\s])')
 
 
 def bajar(url):
